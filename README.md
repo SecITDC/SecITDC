@@ -43,14 +43,6 @@ _BBS Meppen_
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
 </p>
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SecITDC&show_icons=true&theme=dark&hide_border=true" alt="Duc Anh Cao's GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SecITDC&layout=compact&theme=dark&hide_border=true" alt="Top Languages" />
-</p>
 
 <!--
 IMPORTANT: Replace 'YOUR_USERNAME' in the URLs above with your actual GitHub username to make the stats work!
